@@ -21,7 +21,7 @@ bun install
 bun scripts/build.js        # → dist/ + release/*.zip
 bun test                    # 단위 테스트 (렌더러·i18n·백그라운드·빌드 결과물 검증)
 node tests/e2e.cjs          # (Windows node) 브라우저 E2E — 실제 Chrome 에서 스텁으로 확장 동작 재현
-node scripts/store-assets.cjs  # (Windows node) 스토어 이미지 → store/images/
+node scripts/store-assets.cjs  # (Windows node) 스토어 이미지 8개 언어 → store/images/<언어>/ — 일부 언어만: `... store-assets.cjs ko en`
 ```
 - 웹(http/https) `.md` 지원은 기본 꺼짐. 팝업에서 켜면 선택 권한을 요청하고 백그라운드가 콘텐츠 스크립트를 동적 등록
 - mermaid(약 3MB)는 다이어그램이 있는 문서에서만 주입
@@ -43,7 +43,8 @@ node scripts/store-assets.cjs  # (Windows node) 스토어 이미지 → store/im
 |---|---|
 | `release/md-viewer-<버전>.zip` | 업로드 파일 (빌드 시 자동 생성) |
 | `store/listing.md` | 스토어 문구(8개 언어)·권한 사유·데이터 사용 답변 |
-| `store/images/` | 스크린샷 5장 + 홍보 타일 2종 (`node scripts/store-assets.cjs` 로 재생성) |
+| `store/images/<언어>/` | 언어별 스크린샷 5장 + 홍보 타일 2종, `store-icon-128.png` 스토어 아이콘 (`node scripts/store-assets.cjs` 로 재생성) |
+| `store/showcase/<언어>.md` | 스크린샷용 샘플 문서 (제목 순서를 언어끼리 맞출 것) |
 | `docs/privacy.html` | 개인정보 처리방침 (GitHub Pages 로 공개) |
 | `LICENSE`, `dist/THIRD_PARTY_NOTICES.txt` | 본 확장 MIT + 번들 라이브러리 고지 |
 

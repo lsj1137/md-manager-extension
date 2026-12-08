@@ -9,9 +9,10 @@
 | 기본 언어 | English (매니페스트 `default_locale: en`). 스토어 언어 추가: 한국어·日本語·简体中文·繁體中文·Español·Deutsch·Français |
 | 개인정보 처리방침 URL | `https://lsj1137.github.io/md-manager-extension/privacy.html` (`docs/privacy.html` 을 GitHub Pages 로 공개) |
 | 지원 사이트 / 홈페이지 | `https://github.com/lsj1137/md-manager-extension` |
-| 스크린샷 (1280×800) | `store/images/1-light-mermaid.png` ~ `5-settings.png` |
-| 작은 홍보 타일 (440×280) | `store/images/promo-small-440x280.png` |
-| 마키 홍보 타일 (1400×560) | `store/images/promo-marquee-1400x560.png` |
+| 스토어 아이콘 (128×128) | `store/images/store-icon-128.png` (그림 96×96 + 투명 여백 16px) |
+| 스크린샷 (1280×800) | `store/images/<언어>/1-light-mermaid.png` ~ `5-settings.png` — 언어별 등록정보에 그 언어 폴더 이미지를 올림 (`ko`·`en`·`ja`·`zh-CN`·`zh-TW`·`es`·`de`·`fr`) |
+| 작은 홍보 타일 (440×280) | `store/images/<언어>/promo-small-440x280.png` |
+| 마키 홍보 타일 (1400×560) | `store/images/<언어>/promo-marquee-1400x560.png` |
 
 ---
 
