@@ -57,12 +57,13 @@ function boot() {
 }
 
 // 파일 변경 감지: 같은 주소를 주기적으로 다시 읽어본다 (브라우저가 막으면 조용히 포기)
+// 페이지 텍스트는 브라우저가 CRLF→LF 로 바꿔 두므로, 다시 읽은 원문도 LF 로 맞춰 비교한다 (안 하면 CRLF 파일을 변경으로 오인)
 async function watch(viewer, initial) {
   let last = initial;
   const read = async () => {
     const res = await fetch(location.href, { cache: 'no-store' });
     if (!res.ok && res.status !== 0) throw new Error(res.status);
-    return decodeBytes(await res.arrayBuffer());
+    return decodeBytes(await res.arrayBuffer()).replace(/\r\n?/g, '\n');
   };
   try {
     await read();

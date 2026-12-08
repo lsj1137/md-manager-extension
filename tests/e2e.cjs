@@ -402,6 +402,15 @@ test('파일 변경 시 자동 새로고침', async () => {
   await close(p);
 });
 
+test('CRLF 파일은 변경 없으면 다시 그리지 않음', async () => {
+  fs.writeFileSync(LIVE_FILE, '# 윈도우\r\n\r\n본문\r\n');
+  const p = await openDoc('/live/live.md');
+  await q(p, () => (document.querySelector('.mdv-doc h1').dataset.mark = '1'));
+  await sleep(3500); // 감시 주기 1.5초 × 2
+  assert(await q(p, () => document.querySelector('.mdv-doc h1')?.dataset.mark === '1'), '다시 그리지 않음');
+  await close(p);
+});
+
 test('읽던 위치 기억 / 해시가 있으면 해시 우선', async () => {
   const p = await openDoc('/tests/fixtures/long.md');
   await q(p, () => scrollTo(0, 3000));
