@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: '画像を表示するにはフォルダを開いてください',
   landing: {
     lead: 'ここに <b>.md ファイルやフォルダをドロップ</b>するか、下から選んでください。', openFile: 'ファイルを開く', openFolder: 'フォルダを開く',
+    donate: '気に入ったらコーヒーを一杯おごってください',
     sub: 'Markdown テキストを <kbd>Ctrl</kbd>+<kbd>V</kbd> で貼り付けることもできます · 開いたファイルは保存するたびに自動で再描画されます',
     files: 'ファイル', filter: 'ファイル名で絞り込み', pasted: '貼り付けた文書', empty: 'このフォルダには .md ファイルがありません。',
     chips: ['Mermaid', 'シンタックスハイライト', 'KaTeX 数式', '目次', '脚注', 'アラート', 'ダーク / アイボリー', 'HTML・PDF 書き出し'], openOther: '別のファイルを開く (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · 目次', fileAccess: 'ローカルファイル (file://) を開くには <b>ファイルの URL へのアクセスを許可する</b> をオンにしてください。', openSettings: '拡張機能の設定を開く',
     open: 'ファイル / フォルダを開く', theme: 'テーマ', width: '本文の幅', font: 'フォント', size: '文字サイズ', toc: '目次を表示',
     web: 'Web 上の .md ファイルも開く', webHint: 'オンにすると http/https の .md ファイルもレンダリングします。ブラウザがサイトへのアクセス許可を求めます。',
-    foot: '文書内で <kbd>?</kbd> を押すとショートカットを表示します', fonts: ['ゴシック', '明朝'],
+    foot: '文書内で <kbd>?</kbd> を押すとショートカットを表示します', fonts: ['ゴシック', '明朝'], donate: '☕ 応援する',
   },
 };

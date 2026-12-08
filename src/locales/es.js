@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: 'Abre la carpeta para ver las imágenes',
   landing: {
     lead: '<b>Suelta aquí un archivo .md o una carpeta</b>, o elige uno abajo.', openFile: 'Abrir archivo', openFolder: 'Abrir carpeta',
+    donate: '¿Te resulta útil? Invítame a un café',
     sub: 'También puedes pegar texto Markdown con <kbd>Ctrl</kbd>+<kbd>V</kbd> · Los archivos abiertos se vuelven a renderizar cada vez que los guardas',
     files: 'Archivos', filter: 'Filtrar archivos', pasted: 'Documento pegado', empty: 'Esta carpeta no contiene archivos .md.',
     chips: ['Mermaid', 'Resaltado de sintaxis', 'Fórmulas KaTeX', 'Índice', 'Notas al pie', 'Avisos', 'Oscuro / Marfil', 'Exportar HTML · PDF'], openOther: 'Abrir otro archivo (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · Índice', fileAccess: 'Para abrir archivos locales (file://), activa <b>Permitir el acceso a URL de archivo</b>.', openSettings: 'Abrir ajustes de la extensión',
     open: 'Abrir archivo / carpeta', theme: 'Tema', width: 'Ancho del texto', font: 'Fuente', size: 'Tamaño de texto', toc: 'Mostrar contenido',
     web: 'Abrir también archivos .md de la web', webHint: 'También renderiza archivos .md en direcciones http/https. El navegador pedirá permiso de acceso a los sitios.',
-    foot: 'Pulsa <kbd>?</kbd> en un documento para ver los atajos', fonts: ['Sans', 'Serif'],
+    foot: 'Pulsa <kbd>?</kbd> en un documento para ver los atajos', fonts: ['Sans', 'Serif'], donate: '☕ Invítame a un café',
   },
 };

@@ -2,6 +2,7 @@
 import { createViewer, svg } from './app.js';
 import { decodeBytes } from './render.js';
 import { t, lang } from './i18n.js';
+import { DONATE_URL } from './links.js';
 
 const LANDING = { title: 'Markdown Viewer', ...t.landing };
 
@@ -27,6 +28,7 @@ landing.innerHTML = `
     <p class="sub">${LANDING.sub}</p>
     <div class="chips">${LANDING.chips.map((c) => `<span>${c}</span>`).join('')}</div>
   </div>
+  <a class="mdv-donate" href="${DONATE_URL}" target="_blank" rel="noopener">☕ ${LANDING.donate}</a>
   <input type="file" id="mdv-file" accept=".md,.markdown,.mdown,.mkd,.mdx,.txt" hidden>`;
 
 let viewer = null;

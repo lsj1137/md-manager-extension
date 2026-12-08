@@ -57,6 +57,8 @@
 
 ※ 로컬 파일을 열려면 확장 프로그램 세부정보에서 "파일 URL에 대한 액세스 허용"을 켜 주세요.
 ※ 웹의 .md 파일은 팝업에서 "웹의 .md 파일도 열기"를 켰을 때만 동작합니다 (기본은 꺼짐).
+
+☕ 도움이 되셨다면 커피 한 잔으로 응원해 주세요: https://buymeacoffee.com/stillim
 ```
 
 ---
@@ -99,6 +101,8 @@ Turns any .md file you open in the browser into a clean, readable document. Work
 
 Note: to open local files, enable "Allow access to file URLs" on the extension's details page.
 Web .md files are rendered only after you turn on "Also open .md files on the web" in the popup (off by default).
+
+☕ Enjoying it? Support development: https://buymeacoffee.com/stillim
 ```
 
 ---
@@ -135,6 +139,8 @@ Web .md files are rendered only after you turn on "Also open .md files on the we
 
 ■ プライバシー
 • データは一切収集・送信しません。描画はすべてブラウザ内で行われます。
+
+☕ 気に入ったら開発を応援してください: https://buymeacoffee.com/stillim
 ```
 
 ---
@@ -171,6 +177,8 @@ Web .md files are rendered only after you turn on "Also open .md files on the we
 
 ■ 隐私
 • 不收集、不发送任何数据，所有渲染都在浏览器内完成。
+
+☕ 觉得好用？欢迎请我喝杯咖啡: https://buymeacoffee.com/stillim
 ```
 
 ---
@@ -207,6 +215,8 @@ Web .md files are rendered only after you turn on "Also open .md files on the we
 
 ■ 隱私權
 • 不收集、不傳送任何資料，所有轉譯都在瀏覽器內完成。
+
+☕ 覺得好用？歡迎請我喝杯咖啡: https://buymeacoffee.com/stillim
 ```
 
 ---
@@ -243,6 +253,8 @@ Convierte cualquier archivo .md que abras en el navegador en un documento limpio
 
 ■ Privacidad
 • No recopila ni envía ningún dato. Todo se renderiza localmente en tu navegador.
+
+☕ ¿Te resulta útil? Apoya el desarrollo: https://buymeacoffee.com/stillim
 ```
 
 ---
@@ -279,6 +291,8 @@ Macht aus jeder im Browser geöffneten .md-Datei ein sauberes, gut lesbares Doku
 
 ■ Datenschutz
 • Erfasst und sendet keinerlei Daten. Alles wird lokal im Browser dargestellt.
+
+☕ Gefällt es dir? Unterstütze die Entwicklung: https://buymeacoffee.com/stillim
 ```
 
 ---
@@ -315,6 +329,8 @@ Transforme tout fichier .md ouvert dans le navigateur en un document clair et ag
 
 ■ Confidentialité
 • Aucune donnée n’est collectée ni envoyée. Tout est rendu localement dans votre navigateur.
+
+☕ Ça vous plaît ? Soutenez le développement : https://buymeacoffee.com/stillim
 ```
 
 ---

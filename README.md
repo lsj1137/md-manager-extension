@@ -2,6 +2,8 @@
 
 `.md` 파일을 브라우저에서 렌더링하는 Chrome/Edge 확장. Mermaid·코드 하이라이트·KaTeX·목차·테마 지원. 외부 CDN 없이 라이브러리를 모두 내장.
 
+<a href="https://buymeacoffee.com/stillim"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=000" alt="Buy me a coffee"></a>
+
 ## 설치
 0. `bun install && bun scripts/build.js` 로 `dist/` 생성 (또는 Releases 의 zip 압축 해제)
 1. `chrome://extensions` (Edge는 `edge://extensions`) → **개발자 모드** 켜기
@@ -44,3 +46,6 @@ node scripts/store-assets.cjs  # (Windows node) 스토어 이미지 → store/im
 | `store/images/` | 스크린샷 5장 + 홍보 타일 2종 (`node scripts/store-assets.cjs` 로 재생성) |
 | `docs/privacy.html` | 개인정보 처리방침 (GitHub Pages 로 공개) |
 | `LICENSE`, `dist/THIRD_PARTY_NOTICES.txt` | 본 확장 MIT + 번들 라이브러리 고지 |
+
+## 후원
+도움이 되셨다면 [☕ Buy me a coffee](https://buymeacoffee.com/stillim) 로 응원해 주세요. 확장 뷰어 시작 화면과 팝업 하단에도 있습니다 (주소는 `src/links.js` 의 `DONATE_URL`).

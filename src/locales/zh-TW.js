@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: '請開啟所在資料夾以顯示圖片',
   landing: {
     lead: '將 <b>.md 檔案或資料夾拖曳到這裡</b>，或在下方選擇。', openFile: '開啟檔案', openFolder: '開啟資料夾',
+    donate: '覺得好用？請我喝杯咖啡',
     sub: '也可以用 <kbd>Ctrl</kbd>+<kbd>V</kbd> 貼上 Markdown 文字 · 已開啟的檔案每次儲存都會自動重新轉譯',
     files: '檔案', filter: '依檔名篩選', pasted: '貼上的文件', empty: '這個資料夾中沒有 .md 檔案。',
     chips: ['Mermaid', '語法醒目提示', 'KaTeX 數學式', '目錄', '註腳', '提示方塊', '深色 / 象牙白', 'HTML·PDF 匯出'], openOther: '開啟其他檔案 (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · 目錄', fileAccess: '若要開啟本機檔案 (file://)，請開啟 <b>允許存取檔案網址</b>。', openSettings: '開啟擴充功能設定',
     open: '開啟檔案 / 資料夾', theme: '主題', width: '內文寬度', font: '字型', size: '字級', toc: '顯示目錄',
     web: '也開啟網路上的 .md 檔案', webHint: '開啟後也會轉譯 http/https 網址的 .md 檔案，瀏覽器會要求網站存取權限。',
-    foot: '在文件中按 <kbd>?</kbd> 可檢視快速鍵', fonts: ['黑體', '明體'],
+    foot: '在文件中按 <kbd>?</kbd> 可檢視快速鍵', fonts: ['黑體', '明體'], donate: '☕ 請我喝咖啡',
   },
 };

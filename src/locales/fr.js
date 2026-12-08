@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: 'Ouvrez le dossier pour afficher les images',
   landing: {
     lead: '<b>Déposez ici un fichier .md ou un dossier</b>, ou choisissez ci-dessous.', openFile: 'Ouvrir un fichier', openFolder: 'Ouvrir un dossier',
+    donate: 'Ça vous plaît ? Offrez-moi un café',
     sub: 'Vous pouvez aussi coller du texte Markdown avec <kbd>Ctrl</kbd>+<kbd>V</kbd> · Les fichiers ouverts sont réaffichés à chaque enregistrement',
     files: 'Fichiers', filter: 'Filtrer les fichiers', pasted: 'Document collé', empty: 'Ce dossier ne contient aucun fichier .md.',
     chips: ['Mermaid', 'Coloration syntaxique', 'Formules KaTeX', 'Sommaire', 'Notes de bas de page', 'Encadrés', 'Sombre / Ivoire', 'Export HTML · PDF'], openOther: 'Ouvrir un autre fichier (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · Sommaire', fileAccess: 'Pour ouvrir des fichiers locaux (file://), activez <b>Autoriser l’accès aux URL de fichier</b>.', openSettings: 'Ouvrir les paramètres de l’extension',
     open: 'Ouvrir un fichier / dossier', theme: 'Thème', width: 'Largeur du texte', font: 'Police', size: 'Taille du texte', toc: 'Afficher le sommaire',
     web: 'Ouvrir aussi les fichiers .md sur le Web', webHint: 'Affiche aussi les fichiers .md aux adresses http/https. Le navigateur demandera l’accès aux sites.',
-    foot: 'Appuyez sur <kbd>?</kbd> dans un document pour voir les raccourcis', fonts: ['Sans', 'Serif'],
+    foot: 'Appuyez sur <kbd>?</kbd> dans un document pour voir les raccourcis', fonts: ['Sans', 'Serif'], donate: '☕ Offrez-moi un café',
   },
 };

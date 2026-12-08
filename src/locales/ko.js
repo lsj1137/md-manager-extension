@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: '이미지를 보려면 폴더를 열어 주세요',
   landing: {
     lead: '여기에 <b>.md 파일이나 폴더를 끌어다 놓거나</b> 아래에서 고르세요.', openFile: '파일 열기', openFolder: '폴더 열기',
+    donate: '도움이 되셨다면 커피 한 잔 후원해 주세요',
     sub: '마크다운 텍스트를 <kbd>Ctrl</kbd>+<kbd>V</kbd> 로 붙여넣어도 됩니다 · 열린 파일은 저장할 때마다 자동으로 다시 그립니다',
     files: '파일', filter: '파일 이름 검색', pasted: '붙여넣은 문서', empty: '이 폴더에는 .md 파일이 없습니다.',
     chips: ['Mermaid', '코드 하이라이트', 'KaTeX 수식', '목차', '각주', '알림 박스', '다크/아이보리', 'HTML·PDF 내보내기'], openOther: '다른 파일 열기 (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · 목차', fileAccess: '로컬 파일(file://)을 열려면 <b>파일 URL에 대한 액세스 허용</b>을 켜야 합니다.', openSettings: '확장 설정 열기',
     open: '파일 / 폴더 열기', theme: '테마', width: '본문 폭', font: '글꼴', size: '글자 크기', toc: '목차 표시',
     web: '웹의 .md 파일도 열기', webHint: '켜면 http/https 주소의 .md 파일도 렌더링합니다. 브라우저가 사이트 접근 권한을 물어봅니다.',
-    foot: '문서에서 <kbd>?</kbd> 를 누르면 단축키를 볼 수 있습니다', fonts: ['고딕', '명조'],
+    foot: '문서에서 <kbd>?</kbd> 를 누르면 단축키를 볼 수 있습니다', fonts: ['고딕', '명조'], donate: '☕ 후원하기',
   },
 };

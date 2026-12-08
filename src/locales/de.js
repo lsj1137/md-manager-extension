@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: 'Öffne den Ordner, um Bilder anzuzeigen',
   landing: {
     lead: '<b>Ziehe eine .md-Datei oder einen Ordner hierher</b> oder wähle unten aus.', openFile: 'Datei öffnen', openFolder: 'Ordner öffnen',
+    donate: 'Gefällt es dir? Spendier mir einen Kaffee',
     sub: 'Du kannst Markdown-Text auch mit <kbd>Strg</kbd>+<kbd>V</kbd> einfügen · Geöffnete Dateien werden bei jedem Speichern automatisch neu dargestellt',
     files: 'Dateien', filter: 'Dateien filtern', pasted: 'Eingefügtes Dokument', empty: 'Dieser Ordner enthält keine .md-Dateien.',
     chips: ['Mermaid', 'Syntaxhervorhebung', 'KaTeX-Formeln', 'Inhaltsverzeichnis', 'Fußnoten', 'Hinweise', 'Dunkel / Elfenbein', 'HTML- · PDF-Export'], openOther: 'Andere Datei öffnen (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · Inhaltsverzeichnis', fileAccess: 'Um lokale Dateien (file://) zu öffnen, aktiviere <b>Zugriff auf Datei-URLs zulassen</b>.', openSettings: 'Erweiterungseinstellungen öffnen',
     open: 'Datei / Ordner öffnen', theme: 'Design', width: 'Textbreite', font: 'Schrift', size: 'Schriftgröße', toc: 'Inhalt anzeigen',
     web: '.md-Dateien auch im Web öffnen', webHint: 'Stellt auch .md-Dateien unter http/https-Adressen dar. Der Browser fragt nach Zugriff auf Websites.',
-    foot: 'Drücke <kbd>?</kbd> in einem Dokument, um die Tastenkürzel zu sehen', fonts: ['Serifenlos', 'Serif'],
+    foot: 'Drücke <kbd>?</kbd> in einem Dokument, um die Tastenkürzel zu sehen', fonts: ['Serifenlos', 'Serif'], donate: '☕ Spendier mir einen Kaffee',
   },
 };

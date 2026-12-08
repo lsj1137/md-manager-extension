@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: 'Open the folder to show images',
   landing: {
     lead: '<b>Drop a .md file or folder here</b>, or pick one below.', openFile: 'Open file', openFolder: 'Open folder',
+    donate: 'Enjoying it? Buy me a coffee',
     sub: 'You can also paste Markdown text with <kbd>Ctrl</kbd>+<kbd>V</kbd> · Opened files re-render every time you save them',
     files: 'Files', filter: 'Filter files', pasted: 'Pasted document', empty: 'No .md files in this folder.',
     chips: ['Mermaid', 'Syntax highlight', 'KaTeX math', 'TOC', 'Footnotes', 'Alerts', 'Dark / Ivory', 'HTML · PDF export'], openOther: 'Open another file (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · TOC', fileAccess: 'To open local files (file://), turn on <b>Allow access to file URLs</b>.', openSettings: 'Open extension settings',
     open: 'Open file / folder', theme: 'Theme', width: 'Content width', font: 'Font', size: 'Text size', toc: 'Show contents',
     web: 'Also open .md files on the web', webHint: 'Renders .md files on http/https URLs too. Your browser will ask for site access.',
-    foot: 'Press <kbd>?</kbd> in a document to see shortcuts', fonts: ['Sans', 'Serif'],
+    foot: 'Press <kbd>?</kbd> in a document to see shortcuts', fonts: ['Sans', 'Serif'], donate: '☕ Buy me a coffee',
   },
 };

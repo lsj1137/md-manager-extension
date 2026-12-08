@@ -23,6 +23,7 @@ export default {
   imgNeedFolder: '请打开所在文件夹以显示图片',
   landing: {
     lead: '将 <b>.md 文件或文件夹拖到这里</b>，或在下方选择。', openFile: '打开文件', openFolder: '打开文件夹',
+    donate: '觉得好用？请我喝杯咖啡',
     sub: '也可以用 <kbd>Ctrl</kbd>+<kbd>V</kbd> 粘贴 Markdown 文本 · 已打开的文件每次保存都会自动重新渲染',
     files: '文件', filter: '按文件名筛选', pasted: '粘贴的文档', empty: '此文件夹中没有 .md 文件。',
     chips: ['Mermaid', '语法高亮', 'KaTeX 公式', '目录', '脚注', '提示框', '深色 / 象牙白', 'HTML·PDF 导出'], openOther: '打开其他文件 (O)',
@@ -31,6 +32,6 @@ export default {
     sub: 'Mermaid · KaTeX · 目录', fileAccess: '要打开本地文件 (file://)，请开启 <b>允许访问文件网址</b>。', openSettings: '打开扩展设置',
     open: '打开文件 / 文件夹', theme: '主题', width: '正文宽度', font: '字体', size: '字号', toc: '显示目录',
     web: '同时打开网页上的 .md 文件', webHint: '开启后也会渲染 http/https 地址的 .md 文件，浏览器会请求网站访问权限。',
-    foot: '在文档中按 <kbd>?</kbd> 查看快捷键', fonts: ['黑体', '宋体'],
+    foot: '在文档中按 <kbd>?</kbd> 查看快捷键', fonts: ['黑体', '宋体'], donate: '☕ 请我喝咖啡',
   },
 };

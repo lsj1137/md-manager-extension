@@ -281,7 +281,7 @@
 .mdv-help-card p { margin: 16px 0 0; font-size: 12.5px; color: var(--muted); }
 
 /* ---------- 시작 화면 (확장 뷰어 페이지) ---------- */
-.mdv-landing { display: grid; place-items: center; padding: 24px; background:
+.mdv-landing { display: grid; place-items: center; align-content: center; padding: 24px; background:
   radial-gradient(1200px 600px at 20% -10%, color-mix(in srgb, #6366f1 16%, transparent), transparent 60%),
   radial-gradient(900px 500px at 110% 110%, color-mix(in srgb, #ec4899 12%, transparent), transparent 60%), var(--bg); }
 .mdv-drop {
@@ -297,6 +297,8 @@
 .mdv-drop kbd { font: 11px var(--mdv-mono); padding: 1px 6px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; }
 .mdv-drop .chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 22px; }
 .mdv-drop .chips span { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.mdv-donate { margin-top: 18px; font-size: 12.5px; color: var(--muted); text-decoration: none; padding: 4px 10px; border-radius: 999px; transition: color .2s, background .2s; }
+.mdv-donate:hover { color: var(--accent); background: var(--accent-soft); }
 .mdv-landing[data-theme="dark"] { --bg: #16181d; --paper: #1c1f26; --fg: #e4e6eb; --fg-2: #b8bdc7; --muted: #828998; --line: #2c3039; --accent: #8b8cf5; --accent-soft: #23254a; color: var(--fg); }
 .mdv-landing[data-theme="ivory"] { --bg: #f8f5ec; --paper: #fdfbf5; --fg: #2f2a22; --fg-2: #544b3d; --muted: #8f846f; --line: #e7e0cf; --accent: #9a6b3f; --accent-soft: #f1e8d8; color: var(--fg); }
 

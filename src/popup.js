@@ -1,5 +1,6 @@
 // 팝업: 설정 변경 → storage 저장 → 열린 문서에 즉시 반영, 웹 .md 지원 권한 토글
 import { lang, t } from './i18n.js';
+import { DONATE_URL } from './links.js';
 
 const WEB_ORIGINS = ['http://*/*', 'https://*/*'];
 const DEFAULTS = { theme: 'auto', fontSize: 16, width: 'normal', font: 'sans', toc: true };
@@ -13,6 +14,7 @@ const labelSeg = (key, labels) => document.querySelectorAll(`.seg[data-key="${ke
 labelSeg('theme', ['auto', 'light', 'dark', 'ivory'].map((k) => t.themeName[k]));
 labelSeg('width', ['narrow', 'normal', 'wide', 'full'].map((k) => t.widthName[k]));
 labelSeg('font', TEXT.fonts);
+$('#donate').href = DONATE_URL;
 
 let settings = { ...DEFAULTS };
 
